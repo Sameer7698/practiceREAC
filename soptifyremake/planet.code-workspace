@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../planet"
+		},
+		{
+			"path": "../../../codes/web development 2.0 codesnotes"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "spotify clone"
+	}
+}
